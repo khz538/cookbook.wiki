@@ -5,3 +5,5 @@
 ## [User Stories](https://github.com/khz538/nyt-cooking-clone/wiki/User-Stories)
 
 ## [Database Schema](https://github.com/khz538/nyt-cooking-clone/wiki/Database-Schema)
+
+## [Wireframe](https://github.com/khz538/nyt-cooking-clone/wiki/Wireframe)
