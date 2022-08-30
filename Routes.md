@@ -68,4 +68,39 @@
   When logged in, I can add the ingredients of a recipe to my grocery list on the `/recipes/:recipeId` page by clicking a button that says 
     "Add to Grocery List" 
 
-### Update the Grocery List
+### View my Grocery List
+  When logged in, I can view my grocery list by navigating to the `/my-grocery-list` page by clicking a button in the navigation bar
+
+### Update & Delete Items in the Grocery List
+  When logged in, I can edit and remove items from my grocery list on the `/my-grocery-list` page by changing quantities and clicking delete 
+    buttons
+
+## Recipe Box
+
+### Add to the Recipe Box
+  When logged in, I can add a recipe to my recipe box on the `/recipes/:recipeId` page by clicking a button that says 
+    "Save to Recipe Box" 
+
+### View my Recipe Box
+  When logged in, I can view my recipe box by navigating to the `/my-recipe-box` page by clicking a button in the navigation bar
+
+### Update & Delete Items in the Recipe Box
+  When logged in, I can edit and remove items from my recipe box on the `/my-recipe-box` page by clicking Edit and Delete buttons
+
+## Ratings
+
+### Add a Rating
+  When logged in, I can add a rating to a recipe on the recipe detail page by clicking the number stars I want to assign it
+
+### View rating
+  On the recipe detail page, I can see a rating I've submitted by the number of stars showing under the Rate Recipe box
+
+### Edit Rating
+  On the recipe detail page, I can edit a rating by again clicking the star amount I want to assign that recipe
+
+### Delete Rating
+  On the recipe detail page, there will be a remove rating button if I have already submitted one that I can click to remove it
+
+## Search
+
+Users can search keywords in the search bar at the top of each screen to query for specific recipes 
