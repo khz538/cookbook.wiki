@@ -1,7 +1,7 @@
-# [Database Schema](https://github.com/khz538/nyt-cooking-clone/wiki/Database-Schema)
+## [Database Schema](https://github.com/khz538/nyt-cooking-clone/wiki/Database-Schema)
 
-# [Feature List](https://github.com/khz538/nyt-cooking-clone/wiki/Features)
+## [Feature List](https://github.com/khz538/nyt-cooking-clone/wiki/Features)
 
-# [User Stories](https://github.com/khz538/nyt-cooking-clone/wiki/User-Stories)
+## [User Stories](https://github.com/khz538/nyt-cooking-clone/wiki/User-Stories)
 
-# [Database Schema](https://github.com/khz538/nyt-cooking-clone/wiki/Database-Schema)
+## [Database Schema](https://github.com/khz538/nyt-cooking-clone/wiki/Database-Schema)
