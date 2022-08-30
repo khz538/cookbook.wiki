@@ -31,4 +31,10 @@
 * They can view all recipes in their box on one page
 * They can remove recipes from their box
 
+## Grocery List
+* Logged in users can add ingredients to their grocery list
+* They can view their grocery list all on one page
+* They can edit quantities of ingredients in their grocery list
+* They can remove items from their grocery list
+
 ## Keyword Search
