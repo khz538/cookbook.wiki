@@ -40,25 +40,32 @@
 
 ### Add a Recipe
 
-When I'm on the `/new-recipe` page, I can add and list a new recipe so others can view it
+  When I'm on the `/new-recipe` page, I can add and list a new recipe so others can view it
 
 ### Viewing Recipes
 
-When I'm on the `/recipes` page, I can see all the recipes available on the site.
-When I'm on the `/recipes/:recipeId` page, I can see the recipe along with its rating and notes.
+  When I'm on the `/recipes` page, I can see all the recipes available on the site.
+  When I'm on the `/recipes/:recipeId` page, I can see the recipe along with its rating and notes.
 
 ### Updating & Deleting Recipes
 
-As the author of a recipe, I can edit or delete my recipe through clicking a button on the `/users/:id/recipes` page
+  As the author of a recipe, I can edit or delete my recipe through clicking a button on the `/users/:id/recipes` page
 
 ## Notes
 
 ### Add a note
-When on the `/recipes/:recipeId` page, I can add a note to that recipe when I'm logged in
+  When on the `/recipes/:recipeId` page, I can add a note to that recipe when I'm logged in
 
 ### View a note
-I can view a note on the `/recipes/:recipeId` page
+  I can view a note on the `/recipes/:recipeId` page
 
 ### Update & Deleting a note
-I can update or delete a note on the `/recipes/:recipeId` page by clicking an Edit or Delete button on a note I've posted
+  I can update or delete a note on the `/recipes/:recipeId` page by clicking an Edit or Delete button on a note I've posted
 
+## Grocery List
+
+### Add to the Grocery List
+  When logged in, I can add the ingredients of a recipe to my grocery list on the `/recipes/:recipeId` page by clicking a button that says 
+    "Add to Grocery List" 
+
+### Update the Grocery List
