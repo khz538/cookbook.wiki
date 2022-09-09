@@ -14,17 +14,17 @@
 * Logged in user can edit any recipes they've uploaded
 * Logged in user can delete any recipes they've uploaded
 
+## Ratings
+* Logged in users can leave ratings on recipes
+* Logged in users can edit their own ratings
+* Logged in users can delete their own ratings
+* Logged in users can see their rating of the recipe
+
 ## Notes
 * Users can see notes others have left on recipes
 * Logged in user can write notes on recipes
 * Logged in user can edit notes they've written
 * Logged in user can delete notes they've written
-
-## Ratings
-* Logged in users can leave ratings on recipes
-* Logged in users can edit their own ratings
-* Logged in users can delete their own ratings
-* Users can see aggregate rating of recipe
 
 ## Recipe Box
 * Logged in users can add recipes to their recipe box
