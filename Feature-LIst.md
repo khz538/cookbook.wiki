@@ -19,6 +19,7 @@
 * Logged in users can edit their own ratings
 * Logged in users can delete their own ratings
 * Logged in users can see their rating of the recipe
+* If available, an aggregate rating is rendered on the page
 
 ## Notes
 * Users can see notes others have left on recipes
