@@ -39,16 +39,16 @@
 
 ### Add a Recipe
 
-  When I'm on the `/new-recipe` page, I can add and list a new recipe so others can view it
+  When I'm on the `/recipes/new` page, I can add and list a new recipe so others can view it
 
 ### Viewing Recipes
 
-  When I'm on the `/recipes` page, I can see all the recipes available on the site.
+  When I'm on the home `/` page, I can see all the recipes available on the site.
   When I'm on the `/recipes/:recipeId` page, I can see the recipe along with its rating and notes.
 
 ### Updating & Deleting Recipes
 
-  As the author of a recipe, I can edit or delete my recipe through clicking a button on the `/users/:id/recipes` page
+  As the author of a recipe, I can edit or delete my recipe through clicking a button on the `/recipes/:recipeId` page
 
 ## Ratings
 
