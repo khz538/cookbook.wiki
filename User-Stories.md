@@ -51,6 +51,21 @@
 
   As the author of a recipe, I can edit or delete my recipe through clicking a button on the `/users/:id/recipes` page
 
+## Ratings
+
+### Add a Rating
+  When logged in, I can add a rating to a recipe on the recipe detail page by clicking the number stars I want to assign it
+
+### View rating
+  On the recipe detail page, I can see a rating I've submitted by the number of stars showing under the Rate Recipe box
+  I can also see the mean rating of that recipe if ratings for it exist. If not, then the mean rating will not be rendered as there is none.
+
+### Edit Rating
+  On the recipe detail page, I can edit a rating by again clicking the star amount I want to assign that recipe
+
+### Delete Rating
+  On the recipe detail page, there will be a remove rating button if I have already submitted one that I can click to remove it
+
 ## Notes
 
 ### Add a note
@@ -86,20 +101,6 @@
 
 ### Update & Delete Items in the Recipe Box
   When logged in, I can edit and remove items from my recipe box on the `/my-recipe-box` page by clicking Edit and Delete buttons
-
-## Ratings
-
-### Add a Rating
-  When logged in, I can add a rating to a recipe on the recipe detail page by clicking the number stars I want to assign it
-
-### View rating
-  On the recipe detail page, I can see a rating I've submitted by the number of stars showing under the Rate Recipe box
-
-### Edit Rating
-  On the recipe detail page, I can edit a rating by again clicking the star amount I want to assign that recipe
-
-### Delete Rating
-  On the recipe detail page, there will be a remove rating button if I have already submitted one that I can click to remove it
 
 ## Search
 
